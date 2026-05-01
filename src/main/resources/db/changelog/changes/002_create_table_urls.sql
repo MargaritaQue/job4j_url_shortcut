@@ -1,0 +1,7 @@
+CREATE TABLE urls (
+    id BIGSERIAL PRIMARY KEY,
+    url TEXT NOT NULL,
+    code VARCHAR(20) NOT NULL UNIQUE,
+    total BIGINT NOT NULL DEFAULT 0,
+    site_id BIGINT NOT NULL REFERENCES sites(id)
+);

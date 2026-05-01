@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1-create-sites
+      author: marga
+      changes:
+        - sqlFile:
+            path: classpath:db/changelog/changes/001_create_table_sites.sql
+            relativeToChangelogFile: false
+
+  - changeSet:
+      id: 2-create-urls
+      author: marga
+      changes:
+        - sqlFile:
+            path: classpath:db/changelog/changes/002_create_table_urls.sql
+            relativeToChangelogFile: false
