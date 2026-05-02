@@ -18,7 +18,7 @@ public class SiteController {
     private final SiteService siteService;
 
     @PostMapping("/registration")
-    public RegistrationResponse registration(@Valid @RequestBody RegistrationRequest request){
+    public RegistrationResponse registration(@Valid @RequestBody RegistrationRequest request) {
         return siteService.registration(request.getSite());
     }
 }

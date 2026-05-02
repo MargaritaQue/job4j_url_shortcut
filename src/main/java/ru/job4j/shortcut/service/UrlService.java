@@ -8,6 +8,8 @@ import java.util.List;
 public interface UrlService {
 
     String convert(String url, Site site);
+
     String getRedirectUrl(String code);
+
     List<StatisticResponse> statistic(Site site);
 }

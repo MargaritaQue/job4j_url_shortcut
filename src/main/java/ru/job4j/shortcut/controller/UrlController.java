@@ -23,7 +23,6 @@ public class UrlController {
     private final UrlService urlService;
     private final SiteService siteService;
 
-
     @PostMapping("/convert")
     public ConvertResponse convert(@Valid @RequestBody ConvertRequest request,
                                    Authentication authentication) {
