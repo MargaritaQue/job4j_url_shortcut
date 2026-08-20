@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>ru.job4j</groupId>
-	<artifactId>media</artifactId>
+	<artifactId>url_shortcut</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>social_media_api</name>
-	<description>Demo project for Spring Boot</description>
+	<name>job4j_url_shortcut</name>
+	<description>URL shortcut service (Job4j)</description>
 	<url/>
 	<licenses>
 		<license/>
